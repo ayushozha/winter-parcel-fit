@@ -1,0 +1,17 @@
+{
+  "name": "winter-parcel-fit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Train a shared estimate of packing time across workshops. Send six numbers per workshop and keep the item log local.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/parcel-fit/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/parcel-fit/model.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py parcel-fit"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
